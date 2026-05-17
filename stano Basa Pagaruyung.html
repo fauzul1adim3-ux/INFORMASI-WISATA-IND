@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Istano Basa Pagaruyung </title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+         a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html"  class="logo">Menu</a>
+        <h1>Istano Basa Pagaruyung</h1>
+        <p>stano Basa Pagaruyung yang lebih terkenal dengan nama Istana Besar Kerajaan Pagaruyung adalah museum berupa replika istana Kerajaan Pagaruyung,</p>
+    </header>
+
+    <section>
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.6833452087167!2d100.61882997396944!3d-0.4712910352763309!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e2ad2d2be29c7dd%3A0xb19e3eb230efffbc!2sIstano%20Basa%20Pagaruyung!5e0!3m2!1sid!2sid!4v1748919420839!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g3213534-d12788292-Reviews-Emersia_Hotel_Resort-Batusangkar_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://ik.imagekit.io/tvlk/apr-asset/LdXeLXA+oqXWNIFrLYC99QYOtlA3jqOwSUvgo5h4Cg0=/hotelImages/52053681/0/fbb05be63a4ba162e74cefb7a7077134.jpg?ce=0&s=312x&_src=imagekit&tr=c-at_max,f-jpg,fo-auto,h-332,pr-true,q-80,w-480">
+                        <div>
+                            <strong>Emersia Hotel And Resort Batusangkar</strong><br>  
+                           Jl. Hamka No. 41 Jorong Parak, Juar Nagari Baringin, Batusangkar 27211 Indonesia<br class="harga">
+                            3.5 km dari Istana Pagaruyung.<br>
+                         <strong>  Rp 477.217</strong>
+                        </div>
+                    </li>
+                    </a>
+                    
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g3213534-d22150808-Reviews-EmerOne_Hotel-Batusangkar_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://ik.imagekit.io/tvlk/apr-asset/dgXfoyh24ryQLRcGq00cIdKHRmotrWLNlvG-TxlcLxGkiDwaUSggleJNPRgIHCX6/hotel/asset/20023800-c205c965045fe566a332ba7a26de75ce.jpeg?_src=imagekit&tr=c-at_max,f-jpg,fo-auto,h-332,pr-true,q-80,w-480">
+                        <div>
+                            <strong>EmerOne Hotel</strong><br>
+                                 Jl. Sungayang No.30, Batusangkar 27211 Indonesia <br>
+                                 3.9 km dari Istana Pagaruyung.<br>
+                                <strong>Rp 271.392 </strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g3213534-d3184916-Reviews-Puri_Ratna_Joewita-Batusangkar_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/12/eb/92/b0/puri-from-the-sky.jpg" alt="Villa Merapi">
+                        <div>
+                            <strong>Puri Ratna Joewita</strong><br>
+                            Jl. Mesjid Raya Lima Kaum No. 87 Desa Tiga Tumpuk, Kec. Lima Kaum, Batusangkar 27213 Indonesia<br>
+                            6.0 km dari Istana Pagaruyung. <br>
+                           <strong> Rp 385.341</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g3207732-d7124927-Reviews-KHAS_Ombilin_Hotel-Sawahlunto_West_Sumatra_Sumatra.html" target="_blank">
+                     <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/1c/31/bb/e8/evening.jpg" alt="Villa Merapi">
+                        <div>
+                            <strong>KHAS Ombilin Hotel</strong><br>
+                             Jln. Ahmad Yani, Sawahlunto 27411 Indonesia <br>
+                               29.1 km dari Istana Pagaruyung.<br>
+                            <strong>Rp 386.880</strong>
+                        </div>
+                    </li>
+                    </a>
+
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297723-d3669007-Reviews-Aie_Angek_Cottage-Bukittinggi_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/28/10/6e/5f/favehotel-olo-padang.jpg" alt="Villa Merapi">
+                        <div>
+                            <strong>Aie Angek Cottage</strong><br>
+                             Jalan Raya Padang Panjang Bugit Tinggi km 6, Bukittinggi Indonesia<br>
+                          24.8 km dari Istana Pagaruyung.<br>
+                        <strong> Rp 827.556</strong>
+                        </div>
+                    </li>
+                    </a>
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Masuk</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong> Tiket Masuk </strong><br>
+                                Tiket masuk untuk pengunjung domestik dewasa adalah <strong>Rp 15.000</strong> <br>
+                                 sedangkan anak-anak <strong>Rp 7.500</strong> <br>
+                                Pengunjung mancanegara dikenakan tiket sebesar <strong>Rp 30.000</strong>.
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-clipart/20220228/original/pngtree-24-hours-open-transparent-png-png-image_7322552.png">
+                        <div>
+                            <strong> Jam Oprasional </strong><br>
+                             buka setiap hari dari pukul 08:00 hingga 18:00 WIB. <br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong> Area Parkir yang luas</strong><br>
+                           Tersedia area parkir yang cukup luas untuk menampung kendaraan pengunjung.<br>
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-i_V0YVPN97mLlRoJFLs7OPR8-7UjId7jCg&s">
+                        <div>
+                            <strong> Toko Oleh-oleh</strong><br>
+                          Tersedia toko yang menjual berbagai macam kerajinan khas Minangkabau dan oleh-oleh khas daerah.<br>
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwAFfzIl07x5A04uUKkfPFQ_SMiUp7lolhA&s">
+                        <div>
+                            <strong> Toilet</strong><br>
+                         Fasilitas toilet umum tersedia untuk memenuhi kebutuhan pengunjung.<br>
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiXPP-H4-8tz4lEqoVXxaE73XNJ5pWZo9TTg&s">
+                        <div>
+                            <strong> Wahana Permainan</strong><br>
+                         Ada wahana permainan seperti kuda tunggangan, mobil wisata (odong-odong), dan penyewaan baju adat untuk anak-anak.<br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Budaya Istano basa pagaruyung. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

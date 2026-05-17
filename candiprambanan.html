@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candi Prambanan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+           
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        
+        }
+       
+       
+
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+      a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html"  class="logo">Menu</a>
+        <h1>Candi Prambanan</h1>
+        <p>Candi Prambanan adalah bangunan candi bercorak agama Hindu terbesar di Indonesia yang dibangun pada abad ke-9 Masehi. </p>
+    </header>
+
+    <section>   
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.3559836812033!2d110.48889247404907!3d-7.752015276862476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a5ae3dbd859d1%3A0x19e7a03b25955a2d!2sCandi%20Prambanan!5e0!3m2!1sid!2sid!4v1749519143490!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                     <a href="https://www.tripadvisor.co.id/Hotel_Review-g294230-d10520066-Reviews-Platinum_Adisucipto_Hotel_Conference_Center-Yogyakarta_Region_Java.html" target="_blank">
+                    <li class="hotel-info" >
+                        <img  src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/d9/ec/33/pool-at-10th-floor-rooftop.jpg?w=900&h=500&s=1">
+                        <div>
+                           <strong> Platinum Adisucipto Hotel & Conference Center</strong><br>  
+                        Jl. Solo no. 28, 55281 Indonesia<br>
+                        9.7 km dari Candi Prambanan<br>
+                    <strong>Rp 516.996</strong>
+                        </div>
+                    </li>
+                    </a>
+                   
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g2304080-d657551-Reviews-Sahid_Raya_Hotel_Convention_Yogyakarta-Sleman_Sleman_District_Yogyakarta_Region_Java.html" target="_blank">
+                    <li class="hotel-info" >
+                        <img  src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/2d/c6/09/caption.jpg?w=900&h=500&s=11">
+                        <div>
+                           <strong>Sahid Raya Hotel & Convention Yogyakarta</strong><br>  
+                      Jl. Babarsari 2, Sleman 55281 Indonesia<br>
+                       12.0 km dari Candi Prambanan<br>
+                    <strong>Rp 381.596</strong> 
+                        </div>
+                    </li>
+                    </a>
+
+                     <a href="https://www.tripadvisor.co.id/Hotel_Review-g17387317-d1580272-Reviews-Grand_Diamond_Hotel_Yogyakarta-Maguwoharjo_Depok_Sleman_District_Yogyakarta_Region_J.html" target="_blank">
+                    <li class="hotel-info" >
+                        <img  src="https://media-cdn.tripadvisor.com/media/photo-s/0b/e6/5e/73/main-lobby.jpg">
+                        <div>
+                           <strong>Grand Diamond Hotel Yogyakarta</strong><br>  
+                       Jl. Laksda Adisucipto No. 48, Maguwoharjo, Depok 55281 Indonesia<br>
+                      11.1 km dari Candi Prambanan<br>
+                    <strong>Rp 528.718</strong> 
+                        </div>
+                    </li>
+                    </a>
+
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g13219594-d24132992-Reviews-Next_Hotel_Yogyakarta-Caturtunggal_Yogyakarta_Region_Java.html" target="">
+                     <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/24/7b/54/ae/next-hotel-yogyakarta.jpg">
+                        <div>
+                            <strong>Next Hotel Yogyakarta</strong><br>
+                         Jl. Laksda Adisucipto Km 8 Kompleks Malioboro City, Caturtunggal 55281 Indonesia<br>
+                         11.9 km dari Candi Prambanan<br>
+                        <strong>Rp 433.352</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g294230-d9589410-Reviews-Satoria_Hotel_Yogyakarta-Yogyakarta_Region_Java.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/5b/af/06/rooftop-pool-relaxation.jpg?w=900&h=-1&s=1">
+                        <div>
+                            <strong>Satoria Hotel Yogyakarta</strong><br>
+                      Jl. Laksda Adisucipto Km 8, 55282 Indonesia<br>
+                      11.3 km dari Candi Prambanan<br>
+                          <strong>Rp 561.984</strong>
+                        </div>
+                    </li>
+                    </a>
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Wisata </h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Tiket Reguler (Sekali Masuk):</strong><br>
+                     Wisatawan Domestik: Dewasa <strong>Rp 50.000</strong>, Anak (3-10 tahun) <strong> Rp 25.000.</strong> <br>
+                     Wisatawan Mancanegara: Dewasa <strong>USD 25</strong>, Anak (3-10 tahun) <strong>USD 15</strong>.    
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Tiket Terusan (Prambanan - Borobudur): </strong><br>
+                         Wisatawan Domestik: Dewasa <strong>Rp 75.000</strong>, Anak (3-10 tahun) <strong>Rp 35.000</strong><br>
+                        Wisatawan Mancanegara: Dewasa <strong>USD 45</strong>, Anak (3-10 tahun) <strong> USD 27</strong>  
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Tiket Terusan (Prambanan - Ratu Boko): </strong><br>
+                    Wisatawan Domestik: Dewasa <strong>Rp 85.000</strong>, Anak (3-10 tahun) <strong>Rp 40.000</strong>. 
+                     Wisatawan Mancanegara: Dewasa <strong> USD 45</strong>, Anak (3-10 tahun) <strong>USD 27</strong>. 
+                              
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Tiket Naik Candi Borobudur (Wisatawan Asing)</strong><br>
+                     Dewasa (di atas 10 tahun) <strong> Rp 455.000</strong> <br>
+                       Anak-anak (3-10 tahun)<strong>Rp 305.000 </strong>
+                              
+                        </div>
+                    </li>
+                      
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwAFfzIl07x5A04uUKkfPFQ_SMiUp7lolhA&s">
+                        <div>
+                            <strong>Toilet</strong><br>
+                         Tersedia toilet umum di area Candi Borobudur. 
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://moderanesia.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-16-at-06.25.32-800x445.jpeg">
+                        <div>
+                            <strong>Mushola</strong><br>
+                        Tersedia mushola untuk beribadah bagi pengunjung yang beragama Islam. 
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://www.shutterstock.com/image-vector/pinpoint-information-point-map-isolated-260nw-746875687.jpg">
+                        <div>
+                            <strong>Pusat Informasi</strong><br>
+                     Terdapat pusat informasi yang menyediakan informasi mengenai Candi Borobudur dan sekitarnya. 
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong>Area Parkir</strong><br>
+                     Tersedia area parkir yang luas untuk mobil dan bus. 
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Budaya Candi Prambanan. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

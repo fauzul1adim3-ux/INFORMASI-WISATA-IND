@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danau Toba </title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+           
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        
+        }
+       
+       
+
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+
+         a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html"  class="logo">Menu</a>
+        <h1>Danau Toba</h1>
+        <p>Danau Toba adalah danau alami berukuran besar di Sumatera Utara, Indonesia yang terletak di kaldera gunung supervulkan.</p>
+    </header>
+
+    <section>
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d510166.39721439994!2d98.50628740717202!3d2.611403956797249!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3031de07a843b6ad%3A0xc018edffa69c0d05!2sDanau%20Toba!5e0!3m2!1sid!2sid!4v1748924552108!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g5988169-d3435960-Reviews-Taman_Simalem_Resort-Merek_North_Sumatra_Sumatra.html" target="_blank">                 <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/9e/0c/0a/tongging-point-hotel.jpg?w=900&h=-1&s=1">
+                        <div>
+                            <strong>Taman Simalem Resort</strong><br>  
+                          Jl. Sidikalang Km. 9, Merek 22173 Indonesia<br class="harga">
+                           38.9 km dari Danau Toba<br>
+                        <strong>Rp 1.452.529</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g303958-d2699581-Reviews-Mas_Cottages-Samosir_Island_North_Sumatra_Sumatra.html" target="_blank">               <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/08/0d/e7/54/above-mas-cottages-and.jpg">
+                        <div>
+                            <strong>Mas Cottages</strong><br>
+                               jl Tuk Tuk Pinda Raya Tuk Tuk Pindaraya, Samosir 22395 Indonesia<br>
+                                7.2 km dari Danau Toba.<br>
+                            <strong> Rp 337.538</strong>
+                        </div>
+                    </li>
+                    </a>    
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g8132644-d3529766-Reviews-Toba_Village_Inn-Tuktuk_Siadong_Samosir_Island_North_Sumatra_Sumatra.html" target="_blank">                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/14/68/28/64/toba-village-inn.jpg">
+                        <div>
+                            <strong>Toba Village Inn</strong><br>
+                        Jl. Lingkar Tuk -Tuk Kampung Tuktuk Siadong, Tuktuk Siadong, Samosir 22395 Indonesia<br>
+                           8.7 km dari Danau Toba<br>
+                          <strong>Rp 489.445</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g8132644-d12684730-Reviews-Zoe_s_Paradise_Waterfront_Hotel-Tuktuk_Siadong_Samosir_Island_North_Sumatra_Sumatra.html" target="_blank">
+                     <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/28/dd/cf/62/welcome-to-samosir-island.jpg">
+                        <div>
+                            <strong> Zoes Paradise Waterfront Hotel</strong><br>
+                         Jalan Lingkar Tuktuk, Tuktuk Siadong, Samosir 22395 Indonesia<br>
+                       8.9 km dari Danau Toba<br>
+                        <strong>Rp 1.051.891</strong>
+                        </div>
+                    </li>
+                    </a>
+
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g303958-d1601893-Reviews-Horas_Family_Home-Samosir_Island_North_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/27/a3/40/c3/horas-family-home.jpg">
+                        <div>
+                            <strong> Horas Family Home</strong><br>
+                            Jln. Lingkar 3, Samosir 22395 Indonesia<br>
+                       8.9 km dari Danau Toba.<br>
+                          <strong>Rp 1.239.669</strong>
+                        </div>
+                    </li>
+                    </a>
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Masuk</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong> Tiket Masuk Kaldera Toba  </strong><br>
+                             Harga tiket masuk: <strong>Rp10.000 - Rp15.000 per orang.</strong>  <br>
+                             Jam operasional: Buka 24 jam.     
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Toba Caldera Resort</strong><br>
+                            Harga tiket masuk: <strong>Rp17.500 per orang</strong>.  <br>
+                            Jam operasional: <strong>08.00 - 17.00 WIB. </strong>
+
+                                
+                                
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Air Terjun Situmurun</strong><br>
+                           Harga tiket masuk: <strong> Rp5.000 per orang</strong> <br>
+                         Jam operasional: <strong>Buka 24 jam.</strong> 
+                            
+                                
+                                
+                        </div>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-clipart/20220228/original/pngtree-24-hours-open-transparent-png-png-image_7322552.png">
+                        <div>
+                            <strong> Jam Oprasional </strong><br>
+                           Jam operasional Danau Toba sendiri <strong>buka 24 jam. </strong>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong> Area Parkir yang luas</strong><br>
+                           Tersedia area parkir yang cukup luas untuk menampung kendaraan pengunjung.<br>
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-i_V0YVPN97mLlRoJFLs7OPR8-7UjId7jCg&s">
+                        <div>
+                            <strong> Toko Oleh-oleh</strong><br>
+                          Tersedia toko yang menjual berbagai macam kerajinan khas Minangkabau dan oleh-oleh khas daerah.<br>
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwAFfzIl07x5A04uUKkfPFQ_SMiUp7lolhA&s">
+                        <div>
+                            <strong> Toilet</strong><br>
+                         Fasilitas toilet umum tersedia untuk memenuhi kebutuhan pengunjung.<br>
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8ppYdYXFSptSv2DcDmwvQXlVQbVzBSqh9vA&s">
+                        <div>
+                            <strong>Perjalanan dengan kapal</strong><br>
+                          Menjelajahi Danau Toba dengan kapal adalah pengalaman yang tak terlupakan.   <br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Danau Toba . Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

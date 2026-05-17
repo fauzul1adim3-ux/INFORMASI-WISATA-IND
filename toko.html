@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toko Online Lengkap — Dark Mode</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0f0f0f;
+        color: white;
+        transition: .3s;
+    }
+
+    body.light {
+        background: #f0f0f0;
+        color: #000;
+    }
+
+    header {
+        background: #181818;
+        padding: 15px 25px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #333;
+    }
+
+    header h1 { margin: 0; }
+
+    .search-bar input {
+        padding: 8px 12px;
+        border-radius: 6px;
+        border: none;
+        width: 200px;
+    }
+
+    .nav-btns button {
+        padding: 8px 12px;
+        margin-left: 10px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .banner {
+        width: 100%;
+        height: 200px;
+        background: url('https://via.placeholder.com/1200x300') center/cover;
+        animation: slide 10s infinite;
+    }
+
+    @keyframes slide {
+        0% { background-image: url('https://via.placeholder.com/1200x300?text=Promo+Diskon'); }
+        50% { background-image: url('https://via.placeholder.com/1200x300?text=Produk+Terbaru'); }
+        100% { background-image: url('https://via.placeholder.com/1200x300?text=Gratis+Ongkir'); }
+    }
+
+    .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .card {
+        background: #181818;
+        padding: 15px;
+        border-radius: 10px;
+        border: 1px solid #2c2c2c;
+        cursor: pointer;
+        transition: .3s;
+    }
+
+    body.light .card {
+        background: white;
+        color: black;
+        border-color: #ccc;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .btn {
+        padding: 10px;
+        width: 100%;
+        background: #49c5ff;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        margin-top: 8px;
+        font-weight: bold;
+    }
+
+    /* Modal Detail Produk */
+    .modal {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: #0008;
+        display: none;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .modal-content {
+        background: #222;
+        padding: 20px;
+        border-radius: 10px;
+        width: 300px;
+        text-align: center;
+    }
+
+    body.light .modal-content {
+        background: white;
+        color: black;
+    }
+
+    /* Keranjang */
+    #cartPopup {
+        position: fixed;
+        right: 20px;
+        top: 80px;
+        background: #181818;
+        border: 1px solid #333;
+        padding: 15px;
+        border-radius: 8px;
+        width: 250px;
+        display: none;
+    }
+
+    body.light #cartPopup {
+        background: white;
+        border-color: #999;
+        color: black;
+    }
+
+    footer {
+        background: #181818;
+        padding: 15px;
+        text-align: center;
+        margin-top: 30px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>TokoGelap+</h1>
+
+    <div class="search-bar">
+        <input id="searchInput" type="text" placeholder="Cari produk...">
+    </div>
+
+    <div class="nav-btns">
+        <button onclick="toggleTheme()">🌓 Mode</button>
+        <button onclick="toggleCart()">🛒 Keranjang</button>
+        <button onclick="alert('Fitur Login contoh saja')">👤 Login</button>
+    </div>
+</header>
+
+<div class="banner"></div>
+
+<section class="products" id="productList">
+    <!-- Produk akan di-generate otomatis lewat JS -->
+</section>
+
+<footer>
+    © 2025 TokoGelap+ — Fitur lengkap
+</footer>
+
+<!-- Modal Detail Produk -->
+<div class="modal" id="productModal">
+    <div class="modal-content">
+        <h2 id="modalName"></h2>
+        <p id="modalPrice"></p>
+        <button class="btn" onclick="addToCart(modalProduct)">Tambah ke Keranjang</button>
+        <br><br>
+        <button class="btn" style="background:#ff5757" onclick="closeModal()">Tutup</button>
+    </div>
+</div>
+
+<!-- Popup Keranjang -->
+<div id="cartPopup"></div>
+
+<script>
+let products = [
+    { id:1, name:"Produk Keren", price:120000 },
+    { id:2, name:"Produk Premium", price:180000 },
+    { id:3, name:"Produk Murah", price:95000 },
+    { id:4, name:"Produk Limited", price:250000 },
+];
+
+let cart = [];
+let modalProduct = null;
+
+function renderProducts(){
+    let list = document.getElementById("productList");
+    list.innerHTML = "";
+    let search = document.getSearchInput?.value?.toLowerCase?.() || "";
+
+    products
+    .filter(p => p.name.toLowerCase().includes(search))
+    .forEach(p=>{
+        list.innerHTML += `
+            <div class="card" onclick="openModal(${p.id})">
+                <img src="https://via.placeholder.com/300x200" />
+                <h3>${p.name}</h3>
+                <p>Rp ${p.price.toLocaleString()}</p>
+            </div>
+        `;
+    });
+}
+renderProducts();
+
+document.getElementById("searchInput").oninput = renderProducts;
+
+function openModal(id){
+    modalProduct = products.find(p=>p.id == id);
+    document.getElementById("modalName").innerText = modalProduct.name;
+    document.getElementById("modalPrice").innerText = "Rp " + modalProduct.price.toLocaleString();
+    document.getElementById("productModal").style.display = "flex";
+}
+
+function closeModal(){
+    document.getElementById("productModal").style.display = "none";
+}
+
+function addToCart(product){
+    cart.push(product);
+    closeModal();
+    updateCart();
+}
+
+function toggleCart(){
+    let popup = document.getElementById("cartPopup");
+    popup.style.display = popup.style.display == "block" ? "none" : "block";
+}
+
+function updateCart(){
+    let popup = document.getElementById("cartPopup");
+    popup.innerHTML = "<h3>Keranjang</h3>";
+    let total = 0;
+
+    cart.forEach(c=>{
+        popup.innerHTML += `<p>${c.name} — Rp ${c.price.toLocaleString()}</p>`;
+        total += c.price;
+    });
+
+    popup.innerHTML += `<hr><p><strong>Total:</strong> Rp ${total.toLocaleString()}</p>`;
+}
+
+function toggleTheme(){
+    document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>

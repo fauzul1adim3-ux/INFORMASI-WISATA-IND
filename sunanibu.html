@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunan Ibu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+           
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        
+        }
+       
+       
+
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+        a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html"  class="logo">Menu</a>
+        <h1>Sunan Ibu</h1>
+        <p>Tempat wisata bernama Sunan Ibu Sunrise Point merupakan tempat wisata yang ada di Bandung dan menjadi tempat yang cocok untuk menyaksikan matahari terbit. </p>
+    </header>
+
+    <section>
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.6351567113957!2d107.39603586985689!3d-7.168106054478065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e688d79feddeacb%3A0x75753b8abf422573!2sSunan%20Ibu%20Sunrise%20Point!5e0!3m2!1sid!2sid!4v1748938556861!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                    <a href="https://www.traveloka.com/id-id/hotel/indonesia/harris-hotel--conventions-festival-citilink-bandung-271478?clickref=1110l5rIxcv&utm_id=6wVpZzyA&campaign_id=1100l6465&partner_id=1101l345763&gad_source=1" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/91/d8/aa/integrated-with-festival.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>HARRIS Hotel & Conventions Festival CityLink</strong><br>  
+                         Jl. Peta no. 241, Bandung 40323 Indonesia<br>
+                  33.2 km dari sunan ibu<br>
+                    <strong> Rp 511.443</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.traveloka.com/id-id/hotel/indonesia/grand-pasundan-convention-hotel-49721?clickref=1110l5rIxcv&utm_id=6wVpZzyA&campaign_id=1100l6465&partner_id=1101l345763&gad_source=1" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/1b/3d/82/fd/lobby-sitting-area.jpg">
+                        <div>
+                            <strong> Grand Pasundan Convention Hotel</strong><br>
+                           Jl. Peta 147-149, Bandung 40233 Indonesia<br>
+                         33.0 km dari Sunan Ibu<br>
+                      <strong>Rp 595.758</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.traveloka.com/id-id/hotel/indonesia/hotel-88-bandung-kopo-by-wh-3000010009980?clickref=1110l5rIxcv&utm_id=6wVpZzyA&campaign_id=1100l6465&partner_id=1101l345763&gad_source=1" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/de/51/1e/hotel-88-kopo-bandung.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>Hotel 88 Bandung Kopo</strong><br>
+                    Jalan Raya Kopo Cirangrang No. 459, Bandung 40224 Indonesia<br>
+                          31.2 km dari Sunan Ibu<br>
+                      <strong>Rp 374.692</strong>
+                        </div>
+                    </li>
+                    </a>
+                    
+                    <a href="https://foresthillshotelciwidey.com/home/" target="_blank">
+                     <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/31/f2/99/forest-hills-hotel-ciwidey.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>Forest Hills Hotel Ciwidey</strong><br>
+                          Jalan Raya Soreang-Ciwidey KM. 23, Soreang 40911 Indonesia<br>
+                         16.3 km dari Sunan Ibu<br>
+                        <strong>Rp 1.702.380</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.traveloka.com/en-id/hotel/indonesia/pop-hotel-festival-citylink---bandung-291995?clickref=1011lBjI8YCG&utm_id=6wVpZzyA&campaign_id=1100l6465&partner_id=1101l345763&gad_source=1" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/df/f5/e1/lobby-pitstop-cafe.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>POP! Hotel Festival Citylink Bandung</strong><br>
+                       Jl. Peta No.241, Bandung 40323 Indonesia<br>
+                          33.1 km dari Sunan Ibu<br>
+                          <strong>Rp 430.932</strong>
+                        </div>
+                    </li>
+                    </a>
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Wisata </h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://storage.googleapis.com/seo-cms/assets/sunan_ibu_kawah_putih_671f31832c/sunan_ibu_kawah_putih_671f31832c.jpg">
+                        <div>
+                            <strong>Tiket Sunrest Point Sunan Ibu</strong><br>
+                         Harga tiket masuk Sunan Ibu Sunrise Point sekitar <br>
+                          <strong>Rp 11.000 Per Orang.</strong>
+                              
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWnJ2N3fNEHcvaI51fn8mbPjM-Hf0AztAvfw&s">
+                        <div>
+                            <strong>Tiket masuk Kawah Putih</strong><br>
+                        tiket masuk Kawah Putih sebesar  <br>
+                         <strong>Rp 25.000 Per Orang. </strong>
+                              
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://catperku.com/wp-content/uploads/Ontang-anting-satu-satunya-transportasi-yang-mengantarkan-dari-parkiran-bawah-hingga-ke-Kawah-Putih-Ciwidey.jpg">
+                        <div>
+                            <strong>Transportasi Ontang-Anting </strong><br>
+                          Untuk perjalanan pulang-pergi dari area parkir bawah ke Kawah Putih.  <br>
+                          <strong>Rp 20.000 Per Orang</strong>
+                              
+                        </div>
+                    </li>
+                      <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong>Parkir kendaraan pribadi </strong><br>
+                          Parkir motor <strong>Rp 5.000</strong><br>
+                           Parkir mobil <strong>Rp 10.000</strong>.     
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong>Area Parkir</strong><br>
+                          Tentu saja, area parkir untuk kendaraan Anda.
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOtRo_5AhXenM-x_CjrrUAxXhMiKGdt5Fl6w&s">
+                        <div>
+                            <strong>Tempat Duduk</strong><br>
+                          Beberapa tempat menyediakan makanan dan minuman, seperti warung makan atau restoran yang bisa dijumpai di sekitar area.
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://klikpositif.com/wp-content/uploads/2022/01/f9e0de550b4744ee086f59b12902ff32e7736bb6.jpg">
+                        <div>
+                            <strong>Penerangan Jalan</strong><br>
+                       Untuk memudahkan akses menuju area ini, terutama di malam hari.
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://siopen.hulusungaiselatankab.go.id/storage/merchant/products/2023/11/13/b09febeeeb1977b6a3279aace452f5e7.jpg">
+                        <div>
+                            <strong>Penunjuk Arah</strong><br>
+                         Fasilitas ini penting untuk memudahkan pengunjung menuju titik-titik tertentu di area Sunan Ibu. 
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Alam Sunan Ibu. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

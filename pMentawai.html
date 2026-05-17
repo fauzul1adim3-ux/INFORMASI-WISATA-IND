@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulau Mentawai</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+           
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        
+        }
+       
+       
+
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+       a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html" class="logo">Menu</a>
+        <h1>Pulau Mentawai</h1>
+        <p>Kabupaten Kepulauan Mentawai adalah salah satu kabupaten yang terletak di Provinsi Sumatera Barat, Indonesia.</p>
+    </header>
+
+    <section>
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2040982.0053869418!2d98.91297519062395!3d-2.408760516030835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2fd26ea82de46e3b%3A0x3039d80b220cb20!2sKabupaten%20Kepulauan%20Mentawai%2C%20Sumatera%20Barat!5e0!3m2!1sid!2sid!4v1748930098105!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g1572269-d2204426-Reviews-Mentawai_Surf_Camp-Siberut_Mentawai_Islands_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/2d/6b/37/dc/caption.jpg">
+                        <div>
+                            <strong>Mentawai Surf Camp</strong><br>  
+                         Siberut Selatan PeiPei, West Sumatra Indonesia<br> 
+                      <strong>  Rp 3.795.055</strong>
+                        </div>
+                    </li>
+                    </a>
+
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297726-d307991-Reviews-Truntum_Padang-Padang_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/09/7c/dc/45/welcome-to-hw-hotel-padang.jpg">
+                        <div>
+                            <strong>Truntum Padang</strong><br>
+                              Jl. Gereja No. 34, Padang 25118 Indonesia<br>
+                             0.5 km dari Mentawai Tribe Tour <br>
+                        <strong>Rp 532.833</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297726-d1440402-Reviews-HW_Hotel_Padang-Padang_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/09/7c/dc/45/welcome-to-hw-hotel-padang.jpg">
+                        <div>
+                            <strong>HW Hotel Padang</strong><br>
+                      Jl. Hayam Wuruk no. 16, Padang 25118 Indonesia<br>
+                          0.2 km dari Mentawai Tribe Tour<br>
+                       <strong> Rp 425.310</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297726-d1440402-Reviews-HW_Hotel_Padang-Padang_West_Sumatra_Sumatra.html" target="_blank">
+                     <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/03/34/8b/ea/the-alana-hotel.jpg">
+                        <div>
+                            <strong>The Axana Hotel</strong><br>
+                         Jl. Bundo Kandung 14-16, Padang 25119 Indonesia<br>
+                   0.9 km dari Mentawai Tribe Tour<br>
+                     <strong>Rp 412.170</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/2e/c0/55/84/caption.jpg">
+                        <div>
+                            <strong> Hotel Pangeran City</strong><br>
+                          Jl. Dobi No. 3, Padang 25119 Indonesia<br>
+                 0.8 km dari Mentawai Tribe Tour<br>
+                         <strong> Rp 482.885</strong>
+                        </div>
+                    </li>
+                    </a>
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Wisata </h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://i0.wp.com/langgam.id/wp-content/uploads/2022/11/Mentawai-Fast.jpg?resize=800%2C450&ssl=1">
+                        <div>
+                            <strong> Tiket kapal cepat   </strong><br>
+                          Untuk perjalanan satu arah berkisar antara <strong> Rp 150.000 - Rp 300.000 per orang</strong> <br>
+                              
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://www.html.am/images/html-codes/links/boracay-white-beach-sunset-300x225.jpg">
+                        <div>
+                            <strong>Pantai Mapaddegat </strong><br>
+                           Harga tiket masuk mulai dari <strong> Rp 3.000.</strong>
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://i0.wp.com/www.rentalmobilbelitung.net/wp-content/uploads/2019/02/rental-perahu-untuk-island-hopping-e1545914031386.jpg?w=700&ssl=1">
+                        <div>
+                            <strong>Penyewaan Perahu </strong><br>
+                          Harga sewa perahu bisa bervariasi tergantung ukuran dan durasi sewa.
+                        </div>
+                    </li>
+                      <li class="hotel-info">
+                        <img src="https://cdn.hellosehat.com/wp-content/uploads/2020/06/man-about-to-wipeout-of-his-surfboard-1654489-701x467.jpg">
+                        <div>
+                            <strong>Pajak Selancar </strong><br>
+                        Peselancar harus membayar pajak selancar sebesar <strong>Rp 2.000.000</strong>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiu_VtDNUjtrdrHDGj_d_-aL7ptsgkeuI1qg&s">
+                        <div>
+                            <strong> Surfing </strong><br>
+                          Pulau Mentawai  terkenal sebagai salah satu spot surfing terbaik di dunia, dengan surf camp dan berbagai aktivitas seperti snorkeling dan berenang.<br>
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp0OxzAudnM8t6QLpKMEfGSIquR-th6A3PVQ&s">
+                        <div>
+                            <strong> Restoran dan Tempat Makan</strong><br>
+                          Terdapat beberapa tempat makan yang melayani wisatawan internasional, dan warung lokal serta makanan kaki lima yang tersedia di Tuapejat. <br>
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFhV6VJFdSD5VwJc0w8UOAbK0rD0oHqS95sw&s">
+                        <div>
+                            <strong>Transportasi</strong><br>
+                       Terdapat berbagai pilihan moda Transportasi yang bisa membawa anda menjelajah Pulau Mentawai.<br>
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgcyIAwSHLF0uXlkdsES_uGxXX5PTc_ltJRg&s">
+                        <div>
+                            <strong> Fasilitas Rekreasi Air</strong><br>
+                         Penyewaan perahu, arung jeram, dan kegiatan lainnya memungkinkan wisatawan untuk menikmati keindahan laut mentawai dari atas air. <br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Pulau Mentawai  . Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

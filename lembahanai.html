@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisata Alam Air Terjun Lembah Anai</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+       a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html"  class="logo">Menu</a>
+        <h1>Wisata Alam Air Terjun Lembah Anai</h1>
+        <p>Tempat wisata dengan pemandangan alam yang memukau dan aktivitas menarik.</p>
+    </header>
+
+    <section>
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1994.837678945007!2d100.33637873832893!3d-0.4850353177618445!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2fd5239b04efe7d3%3A0xfa4a00004d31f7ec!2sAir%20Terjun%20Lembah%20Anai!5e0!3m2!1sid!2sid!4v1748914967802!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297726-d2211434-Reviews-Premier_Basko_Hotel-Padang_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/05/58/e0/30/aerowisata-premier-basko.jpg" alt="Premier Basko Hotel">
+                        <div>
+                            <strong>Premier Basko Hotel</strong><br>
+                            2.1 km dari Air Terjun Lembah Anai.<br>
+                            Jl. Khatib Sulaiman no. 48A, Padang 25173 Indonesia<br class="harga">
+                            <strong>Rp 459.868</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297726-d12936889-Reviews-Whiz_Prime_Hotel_Khatib_Sulaiman_Padang-Padang_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/16/03/64/b5/whiz-prime-hotel-khatib.jpg" alt="Hotel Khatib Sulaiman Padang">
+                        <div>
+                            <strong>Whiz Prime Hotel Khatib Sulaiman Padang</strong><br>
+                           Jl. Khatib Sulaiman no. 48A, Padang 25173 Indonesia<br>
+                            <strong>Rp 459.868  </strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297726-d2443385-Reviews-Mercure_Padang-Padang_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/03/75/fa/81/mercure-padang.jpg" alt="Villa Merapi">
+                        <div>
+                            <strong>Mercure Padang</strong><br>
+                           Jl. Purus IV no. 8, Padang 25115 Indonesia <br>
+                            5.0 km dari Air Terjun Lembah Anai <br>
+                           <strong> Rp 535.537</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297726-d5308148-Reviews-Ibis_Padang-Padang_West_Sumatra_Sumatra.html" target="_blank">
+                     <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/06/61/44/22/ibis-padang.jpg" alt="Villa Merapi">
+                        <div>
+                            <strong>Ibis Padang</strong><br>
+                           Jl. Taman Siswa No 1A, Padang 25139 Indonesia<br>
+                           4.0 km dari Air Terjun Lembah Anai <br>
+                           <strong>Rp 376.124</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297726-d10712215-Reviews-Favehotel_Olo_Padang-Padang_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/28/10/6e/5f/favehotel-olo-padang.jpg" alt="Villa Merapi">
+                        <div>
+                            <strong>favehotel Olo Padang</strong><br>
+                           Jln. Belakang Olo no. 46, Padang 25116 Indonesia.<br>
+                          5.9 km dari Air Terjun Lembah Anai <br>
+                        <strong>  Rp 363.622</strong>
+                        </div>
+                    </li>
+                    </a>
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Masuk</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Informasi Tiket Wisata</strong><br>
+                                Harga tiket masuk Air Terjun Lembah Anai sangat terjangkau <br> 
+                                Yaitu untuk dewasa <strong>Rp 5.000</strong> <br>
+                                 Dan untuk anak-anak <strong>Rp 3.000</strong>
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-clipart/20220228/original/pngtree-24-hours-open-transparent-png-png-image_7322552.png">
+                        <div>
+                            <strong> Jam Oprasional </strong><br>
+                              Lembah Anai, baik sebagai objek wisata Air Terjun maupun kawasan secara keseluruhan, umumnya buka 24 jam setiap hari.<br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong> Area Parkir yang luas</strong><br>
+                           Tersedia area parkir yang cukup luas untuk menampung kendaraan pengunjung.<br>
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://halloriau.com/foto_berita/83IMG_20240128_104108_(500_x_330_piksel).jpg">
+                        <div>
+                            <strong> Warung Makan</strong><br>
+                          Berbagai warung makan menyediakan makanan dan minuman khas Sumatera Barat.<br>
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwAFfzIl07x5A04uUKkfPFQ_SMiUp7lolhA&s">
+                        <div>
+                            <strong> Toilet</strong><br>
+                         Fasilitas toilet umum tersedia untuk memenuhi kebutuhan pengunjung.<br>
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://www.shutterstock.com/image-vector/selfie-spot-sticker-sign-design-600w-454146112.jpg">
+                        <div>
+                            <strong> Spot Foto</strong><br>
+                         Terdapat beberapa spot foto menarik yang bisa digunakan untuk mengabadikan momen liburan.<br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Alam Air Terjun Lembah Anai. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

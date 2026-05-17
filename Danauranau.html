@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danau Ranau </title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+           
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        
+        }
+       
+       
+
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+               a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+  
+
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html" target="_blank" class="logo">Menu</a>
+        <h1>Danau Ranau</h1>
+        <p>Danau Ranau adalah danau terbesar kedua di Sumatra setelah Danau Toba.</p>
+    </header>
+
+    <section>
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127211.26258415706!2d103.8565801449589!3d-4.880587276321814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e3874bed7238479%3A0xf68831ae9aad721c!2sDanau%20Ranau!5e0!3m2!1sid!2sid!4v1748925677687!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g3138249-d21175334-Reviews-Krui_Surfing-Krui_Lampung_Sumatra.html" target="_blank">                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/2d/6b/37/dc/caption.jpg">
+                        <div>
+                            <strong>Krui Surfing</strong><br>  
+                         Krui surfing Jl Pantai Walur, Kecamatan Krui Selatan, Kabupaten Pesisir Barat.lampung, Krui 34874 Indonesia<br class="harga">
+                          42.2 km dari Danau Ranaubr>
+                       <strong> Rp 3.545.455</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g25164859-d26875841-Reviews-Oyo_Homes_91248_Desa_Wisata_Banding_Agung_Danau_Ranau-Bandar_Agung_Ranau_South_Suma.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/2f/84/94/24/lobby-or-reception.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong> Oyo Homes 91248 Desa Wisata Banding Agung Danau Ranau</strong><br>
+                              Tanjung Harapan, Banding Agung, Ogan Komering Ulu Selatan,, Bandar Agung Ranau 32274 Indonesia<br>
+                               9.4 km dari Danau Ranau<br>
+                          <strong>Rp 48.749</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.klook.com/id/hotels/detail/1247136-capital-o-92316-wisma-widya-loka-pratama-near-futsal-tebing-gading/" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/14/68/28/64/toba-village-inn.jpg">
+                        <div>
+                            <strong>Capital O 92316 Wisma Widya Loka Pratama</strong><br>
+                       Jl. Ahmad Yani Ogan Komering Ogan Komering Ulu Selatan,sumatera Selatan,, Muara Dua 32211 Indonesia<br>
+                          34.1 km dari Danau Ranau<br>
+                       <strong> Rp 175.898</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.nz/Hotel_Review-g27740259-d27739518-Reviews-Spot_On_91910_Arfan_House-Gunung_Terang_South_Sumatra_Sumatra.html" target="_blank">
+                     <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/2f/7f/ef/7f/bedroom.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>Spot On 91910 Arfan House</strong><br>
+                         Sukarami, Tiga Dihaji, Ogan Komering Ulu Selatan, Gunung Terang 32264 Indonesia<br>
+                    34.4 km dari Danau Ranau<br>
+                      <strong>Rp 29.053</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g3138249-d8284735-Reviews-BeOcean_Krui-Krui_Lampung_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/b2/45/2b/beocean-krui.jpg?w=900&h=-1&s=1">
+                        <div>
+                            <strong> BeOcean Krui</strong><br>
+                           Jl. Pantai Wisata Walur, Krui 34784 Indonesia<br>
+                     41.2 km dari Danau Ranau<br>
+                        <strong>  Rp 1.239.669</strong>
+                        </div>
+                    </li>
+                    </a>
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Masuk</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong> Informasi Tiket Wisata  </strong><br>
+                         Harga Tiket Masuk per orang <strong>Rp 10.000 </strong>  <br>
+                              
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-clipart/20220228/original/pngtree-24-hours-open-transparent-png-png-image_7322552.png">
+                        <div>
+                            <strong> Jam Oprasional </strong><br>
+                            Setiap hari dari pukul 08.00 hingga 17.00 WIB. 
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong> Area Parkir yang luas</strong><br>
+                           Tersedia area parkir yang cukup luas untuk menampung kendaraan pengunjung.<br>
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-i_V0YVPN97mLlRoJFLs7OPR8-7UjId7jCg&s">
+                        <div>
+                            <strong> Toko Oleh-oleh</strong><br>
+                          Tersedia toko yang menjual berbagai macam kerajinan khas Minangkabau dan oleh-oleh khas daerah.<br>
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwAFfzIl07x5A04uUKkfPFQ_SMiUp7lolhA&s">
+                        <div>
+                            <strong> Toilet</strong><br>
+                         Fasilitas toilet umum tersedia untuk memenuhi kebutuhan pengunjung.<br>
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgcyIAwSHLF0uXlkdsES_uGxXX5PTc_ltJRg&s">
+                        <div>
+                            <strong> Fasilitas Rekreasi Air</strong><br>
+                         Penyewaan perahu, arung jeram, dan kegiatan lainnya memungkinkan wisatawan untuk menikmati keindahan Danau Ranau dari atas air. <br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Danau Toba . Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

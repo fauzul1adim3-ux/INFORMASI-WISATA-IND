@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candi Brobudur</title>   
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+           
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        
+        }
+       
+       
+
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+      a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html"  class="logo">Menu</a>
+        <h1>Candi Brobudur</h1>
+        <p>Candi Borobudur adalah candi Buddha terbesar di dunia, terletak di Magelang, Jawa Tengah, Indonesia.</p>
+    </header>
+
+    <section>   
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3954.6973689465976!2d110.19924518885493!3d-7.607873800000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a8cf009a7d697%3A0xdd34334744dc3cb!2sCandi%20Borobudur!5e0!3m2!1sid!2sid!4v1749007747317!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                     <a href="https://www.tripadvisor.co.id/Hotel_Review-g790291-d21506249-Reviews-Hotel_Le_Temple-Borobudur_Magelang_Central_Java_Java.html" target="_blank">
+                    <li class="hotel-info" >
+                        <img  src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/f0/23/c2/caption.jpg?w=900&h=500&s=1">
+                        <div>
+                           <strong>Hotel Le Temple</strong><br>  
+                        Jalan Sawah Borobudur, Borobudur, Magelang<br>
+                        0.80 km dari Candi Borobudur <br>
+                    <strong>Rp 4.572.056</strong>
+                        </div>
+                    </li>
+                    </a>
+                   
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g790291-d15592115-Reviews-Gopalan_Borobudur-Borobudur_Magelang_Central_Java_Java.html" target="_blank">
+                    <li class="hotel-info" >
+                        <img  src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/8e/2c/a1/20200709-134523-largejpg.jpg?w=900&h=500&s=1">
+                        <div>
+                           <strong>Gopalan Borobudur</strong><br>  
+                       Jl. Borobudur - Ngadiharjo Dusun XX, Borobudur, Magelang<br>
+                        0.58 km dari Candi Borobudur<br>
+                    <strong>Rp 918.391</strong> 
+                        </div>
+                    </li>
+                    </a>
+
+                     <a href="https://www.tripadvisor.co.id/Hotel_Review-g790291-d12221350-Reviews-Plataran_Heritage_Borobudur_Hotel_The_Heritage_Convention_Center-Borobudur_Magelang_C.html" target="_blank">
+                    <li class="hotel-info" >
+                        <img  src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/63/3f/d3/plataran-heritage-borobudur.jpg?w=300&h=300&s=1">
+                        <div>
+                           <strong>Plataran Heritage Borobudur Hotel</strong><br>  
+                       Dusun Kretek, Karangrejo, Borobudur, Magelang 56553 Indonesia<br>
+                       1.5 km dari Candi Borobudur<br>
+                    <strong>Rp 2.736.999</strong> 
+                        </div>
+                    </li>
+                    </a>
+
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g790291-d32983823-Reviews-Moritz_Hill_Borobudur_Resort_Spa-Borobudur_Magelang_Central_Java_Java.html" target="">
+                     <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/89/43/9b/caption.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong> Moritz Hill Borobudur Resort & Spa</strong><br>
+                         Jl. Borobudur Ngadiharjo Dusun Bumisegoro, Borobudur, Magelang 56553 Indonesia<br>
+                         0.85 km dari Candi Borobudur <br>
+                        <strong>Rp 1.981.555</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g790291-d12334454-Reviews-Wahid_Borobudur-Borobudur_Magelang_Central_Java_Java.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/6f/6f/73/wahid-borobudur.jpg?w=900&h=-1&s=1">
+                        <div>
+                            <strong> Wahid Borobudur</strong><br>
+                      Jln. Medang Kamulan Janan Village, Borobudur, Magelang 56553 Indonesia<br>
+                      0.76 km dari Candi Borobudur <br>
+                          <strong>Rp 488.577</strong>
+                        </div>
+                    </li>
+                    </a>
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Wisata </h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Tiket Reguler/Pelataran (Wisatawan Domestik)</strong><br>
+                          Dewasa (di atas 10 tahun) <strong>Rp 50.000</strong> <br>
+                        Anak-anak (3-10 tahun) Per Orang <strong> Rp 25.000 </strong>
+                              
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Tiket Naik Candi Borobudur (Wisatawan Domestik)</strong><br>
+                      Dewasa (di atas 10 tahun) <strong> Rp 120.000</strong>  
+                         Anak-anak (3-10 tahun) <strong>Rp 75.000</strong>
+                              
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Tiket Reguler/Pelataran (Wisatawan Asing)</strong><br>
+                       Dewasa (di atas 10 tahun)<strong> Rp 400.000</strong> <br>
+                       Anak-anak (3-10 tahun) <strong>Rp 240.000</strong>
+                              
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Tiket Naik Candi Borobudur (Wisatawan Asing)</strong><br>
+                     Dewasa (di atas 10 tahun) <strong> Rp 455.000</strong> <br>
+                       Anak-anak (3-10 tahun)<strong>Rp 305.000 </strong>
+                              
+                        </div>
+                    </li>
+                      
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwAFfzIl07x5A04uUKkfPFQ_SMiUp7lolhA&s">
+                        <div>
+                            <strong>Toilet</strong><br>
+                         Tersedia toilet umum di area Candi Borobudur. 
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://moderanesia.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-16-at-06.25.32-800x445.jpeg">
+                        <div>
+                            <strong>Mushola</strong><br>
+                        Tersedia mushola untuk beribadah bagi pengunjung yang beragama Islam. 
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://www.shutterstock.com/image-vector/pinpoint-information-point-map-isolated-260nw-746875687.jpg">
+                        <div>
+                            <strong>Pusat Informasi</strong><br>
+                     Terdapat pusat informasi yang menyediakan informasi mengenai Candi Borobudur dan sekitarnya. 
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong>Area Parkir</strong><br>
+                     Tersedia area parkir yang luas untuk mobil dan bus. 
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Budaya Candi Brobudur. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

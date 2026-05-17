@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ngarai sianok </title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+       a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html"  class="logo">Menu</a>
+        <h1>Ngarai Sianok </h1>
+        <p>Ngarai Sianok merupakan sebuah lembah curam yang terletak di perbatasan Kota Bukittinggi, di Kecamatan IV Koto, Kabupaten Agam, Sumatera Barat.</p>
+    </header>
+
+    <section>
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7606809493395!2d100.36267497396864!3d-0.30797913533724997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2fd538bc116a0d43%3A0x2f790b71cab9c6c9!2sPanorama%20Ngarai%20Sianok!5e0!3m2!1sid!2sid!4v1748923414328!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297723-d20973249-Reviews-The_Balcone_Hotel_Resort_Bukittinggi-Bukittinggi_West_Sumatra_Sumatra.html" target="_blank">                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/1c/7c/aa/38/sunset-view-by-zone-1.jpg">
+                        <div>
+                            <strong> The Balcone Hotel & Resort Bukittinggi</strong><br>  
+                          Jl. Raya Bukittinggi - Medan Km. 7, Bukittinggi 26152 Indonesia<br class="harga">
+                           1.2 km dari Ngarai Sianok<br>
+                          <strong>Rp 761.815</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297723-d3236354-Reviews-Grand_Rocky_Hotel_Bukittinggi-Bukittinggi_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/0a/7a/19/74/hotel-view.jpg">
+                        <div>
+                            <strong>Grand Rocky Hotel Bukittinggi</strong><br>
+                                Jl. Komodor Laut Yos Sudarso no. 29 Guguk Panjang, Bukittinggi 26115 Indonesia <br>
+                                 6.1 km dari Ngarai Sianok.<br>
+                          <strong>   Rp 707.108</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297723-d21315086-Reviews-Hotel_Santika_Bukittinggi-Bukittinggi_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/56/81/b6/main-building.jpg?w=900&h=500&s=1" alt="Villa Merapi">
+                        <div>
+                            <strong>Hotel Santika Bukittinggi</strong><br>
+                          Jl. Tuanku Nan Renceh No.33, Bukittinggi 26115 Indonesia<br>
+                           6.2 km dari Ngarai Sianok<br>
+                           <strong>Rp 1.052.273</strong>
+                        </div>
+                    </li>
+                    </a>
+
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297723-d11824075-Reviews-Hotel_Mersi_Bukittinggi-Bukittinggi_West_Sumatra_Sumatra.html" target="_blank">
+                     <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/b5/da/86/lobby-hotel.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>Hotel Mersi Bukittinggi</strong><br>
+                          Jl. Tuanku Nan Renceh no. 30 Bukittinggi, Bukittinggi Indonesia<br>
+                             6.2 km dari Ngarai Sianok<br>
+                         <strong> Rp 619.085</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297723-d26632369-Reviews-Villa_Copenhagen_Bukittinggi-Bukittinggi_West_Sumatra_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/b4/da/c7/villa-copenhagen.jpg?w=900&h=500&s=1" alt="Villa Merapi">
+                        <div>
+                            <strong>Villa Copenhagen Bukittinggi</strong><br>
+                            107 Jalan Kirab Remaja, Bukittinggi 26136 Indonesia<br>
+                         5.4 km dari Ngarai Sianok.<br>
+                     <strong>    Rp 454.545</strong>
+                        </div>
+                    </li>
+                    </a>
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Masuk</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Informasi Tiket Wisata</strong><br>
+                               Harga tiket masuk Ngarai Sianok untuk orang dewasa adalah <strong>Rp 15.000 </strong><br>
+                                 sedangkan untuk anak-anak <strong>Rp 10.000</strong>
+                                
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-clipart/20220228/original/pngtree-24-hours-open-transparent-png-png-image_7322552.png">
+                        <div>
+                            <strong> Jam Oprasional </strong><br>
+                           Jam operasional Ngarai Sianok adalah dari pukul 09.30 hingga 17.30, setiap hari kecuali Jumat. 
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong> Area Parkir yang luas</strong><br>
+                           Tersedia area parkir yang cukup luas untuk menampung kendaraan pengunjung.<br>
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-i_V0YVPN97mLlRoJFLs7OPR8-7UjId7jCg&s">
+                        <div>
+                            <strong> Toko Oleh-oleh</strong><br>
+                          Tersedia toko yang menjual berbagai macam kerajinan khas Minangkabau dan oleh-oleh khas daerah.<br>
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwAFfzIl07x5A04uUKkfPFQ_SMiUp7lolhA&s">
+                        <div>
+                            <strong> Toilet</strong><br>
+                         Fasilitas toilet umum tersedia untuk memenuhi kebutuhan pengunjung.<br>
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHcNSxHLYI157TvQjzJ80P3LhtsXGTqgSi9g&s">
+                        <div>
+                            <strong> Taman Panorama</strong><br>
+                          Area rekreasi dengan gazebo, tempat duduk, dan spot foto yang menghadap langsung ke ngarai.  <br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Ngarai Siganok . Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

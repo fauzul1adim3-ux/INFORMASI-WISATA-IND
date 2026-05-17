@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+           
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        
+        }
+       
+       
+
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+             a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html"  class="logo">Menu</a>
+        <h1>Monumen Nasional</h1>
+        <p>Monumen Nasional yang disingkat dengan Monas atau Tugu Monas adalah monumen peringatan setinggi 132 meter, terletak tepat di tengah Lapangan Medan Merdeka.</p>
+    </header>
+
+    <section>
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.666347494426!2d106.82458402402452!3d-6.175403010511381!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5d2e764b12d%3A0x3d2ad6e1e0e9bcc8!2sMonumen%20Nasional!5e0!3m2!1sid!2sid!4v1748937259153!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                    <a href="https://www.ihg.com/holidayinnexpress/hotels/id/in/jakarta/jktwh/hoteldetail" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/f0/51/53/hotel-exterior-of-holiday.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>Holiday Inn Express Jakarta Wahid Hasyim, an IHG hotel</strong><br>  
+                         Jl. KH Wahid Hasyim no. 123, Jakarta 10240 Indonesia<br>
+                   1.4 km dari Monumen Nasional (MONAS)<br>
+                    <strong> Rp 773.000 </strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://ashleyhotelgroup.com/id/ashley-sabang/" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/1b/3d/82/fd/lobby-sitting-area.jpg">
+                        <div>
+                            <strong>Ashley Hotel Sabang</strong><br>
+                            Jl. H. Agus Salim 22 A-B, Jakarta 10340 Indonesia<br>
+                          1.4 km dari Monumen Nasional (MONAS)<br>
+                      <strong>Rp 1.565.391</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.hotelborobudur.com/id/5-star-hotels-indonesia/" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/f1/05/14/aerial-hotel-borobudur.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong> Hotel Borobudur Jakarta</strong><br>
+                     Jl. Lapangan Banteng Selatan, Jakarta 10710 Indonesia<br>
+                          1.0 km dari Monumen Nasional (MONAS)<br>
+                      <strong>Rp 1.090.892</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://ashleyhotelgroup.com/id/ashley-tugu-tani/" target="_blank">
+                     <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/2b/de/d0/4e/lobby-seating-area.jpg">
+                        <div>
+                            <strong>Ashley Tugu Tani</strong><br>
+                          Jl. K.H. Wahid Hasyim No.4A, RT.2/RW.7, Jakarta 10350 Indonesia<br>
+                         1.2 km dari Monumen Nasional (MONAS)<br>
+                        <strong>Rp 960.160</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.traveloka.com/id-id/hotel/indonesia/intercontinental-hotels-jakarta-pondok-indah-an-ihg-hotel-4000000956122" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/81/8d/2a/premium-deluxe-room.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>InterContinental Jakarta Pondok Indah, an IHG Hotel</strong><br>
+                       Jalan Metro Pondok Indah Kav. IV TA, Jakarta 12310 Indonesia<br>
+                           11.2 km dari Monumen Nasional (MONAS)<br>
+                          <strong>Rp 2.115.000</strong>
+                        </div>
+                    </li>
+                    </a>
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Wisata </h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://fajarwalker.com/wp-content/uploads/2024/08/DSCF6783_compress-1536x1024.jpg">
+                        <div>
+                            <strong>Tiket Pelataran Puncak</strong><br>
+                         Dewasa <strong>Rp 24.000</strong> <br>
+                         Anak-anak/Pelajar <strong>Rp 6.000</strong> <br>
+                         Mahasiswa <strong>Rp 13.000</strong>
+                              
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://primaindisoft.com/blog/wp-content/uploads/2019/08/museum-monas-300x200.jpg">
+                        <div>
+                            <strong>Tiket Museum</strong><br>
+                          Dewasa <strong>Rp 8.000</strong> <br>
+                         Anak-anak/Pelajar <strong> Rp 3.000</strong> <br>
+                         Mahasiswa <strong>Rp 13.000 </strong>
+                              
+                        </div>
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong>Area Parkir</strong><br>
+                          Tersedia area parkir luas untuk pengunjung yang datang dengan kendaraan pribadi. 
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwAFfzIl07x5A04uUKkfPFQ_SMiUp7lolhA&s">
+                        <div>
+                            <strong>Toilet Umum</strong><br>
+                         Toilet umum yang bersih dan nyaman tersedia di beberapa titik di sekitar Monas. 
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://pbs.twimg.com/media/DSmL3eeVwAUUFZJ?format=jpg&name=small">
+                        <div>
+                            <strong>Fasilitas Olahraga</strong><br>
+                       Terdapat Lapangan futsal, basket, dan voli dapat digunakan secara gratis. 
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,q_auto:best,w_640/v1533097114/wxqtiuuyycl2otggjmje.jpg">
+                        <div>
+                            <strong>Fasilitas Bike Sharing</strong><br>
+                         Sepeda gratis yang dapat dipinjam untuk berkeliling kawasan Monas. 
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Monumen Nasional. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

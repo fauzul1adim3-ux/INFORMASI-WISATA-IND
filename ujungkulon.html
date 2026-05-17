@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taman Nasional ujungkulon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+           
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        
+        }
+       
+       
+
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+         a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html"  class="logo">Menu</a>
+        <h1>Taman Nasional Ujung kulon</h1>
+        <p>Taman Nasional Ujung Kulon terletak di Semenanjung Ujung Kulon, bagian paling barat di Pulau Jawa, Indonesia.</p>
+    </header>
+
+    <section>
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.878074673705!2d105.37253387403351!3d-6.784689066349789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e42233395979ea1%3A0x8df3a34e43b4c872!2sTaman%20Nasional%20Ujung%20Kulon!5e0!3m2!1sid!2sid!4v1748936375966!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                    <a href="https://www.traveloka.com/id-id/hotel/indonesia/8988-beach-resort-9000001202389" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/6f/8c/2f/caption.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>8988 Beach Resort</strong><br>  
+                         24.5 km dari Ujung Kulon National Park<br>
+                    Jalan Taman Nasional Ujung Kulon, Kertajaya 42283 Indonesia <br>
+                       <strong>Rp 605.434</strong>
+                        </div>
+                    </li>
+                    </a>
+
+
+                    <a href="https://www.traveloka.com/id-id/hotel/indonesia/kalicaa-villa-tanjung-lesung-3000010013239" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/a5/f0/95/kalicaa-villa-resort.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong> Kalicaa Villa Resort</strong><br>
+                             Tanjungjaya 42281 Indonesia<br>
+                          45.5 km dari Ujung Kulon National Park <br>
+                      <strong> Rp 605.434</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.traveloka.com/id-id/hotel/indonesia/penginapan-bunar-tunggal-tanjung-lesung-3000020015172" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/3f/6b/6b/rumah-kirai.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>Bunar Tunggal</strong><br>
+                     Jalan Tanjung Lesung No. 22 Panimbang Tanjungjaya, 200 Meter Dari Pintu Masuk Tanjung Lesung, Pandeglang 42281 Indonesia<br>
+                          45.5 km dari Ujung Kulon National Park<br>
+                       <strong>Rp 262.889</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.traveloka.com/id-id/hotel/indonesia/tanjung-lesung-beach-hotel-3000010013177" target="_blank">
+                     <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/00/55/d5/tanjung-lesung-beach.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>Tanjung Lesung Beach Hotel</strong><br>
+                          Tanjung Lesung Kav R 14 A, Tanjung Lesung 42281 Indonesia<br>
+                         45.8 km dari Ujung Kulon National Park<br>
+                       <strong> Rp 806.816</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.traveloka.com/id-id/hotel/indonesia/avery-coconut-island---hotel-and-beach--resort-9000000881909" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/1a/08/57/f4/restaurant.jpg">
+                        <div>
+                            <strong>Coconut Island Carita</strong><br>
+                        Jl. Raya Carita Labuan KM 3.8, Carita, Labuhan 42211 Indonesia<br>
+                            69.1 km dari Ujung Kulon National Park<br>
+                        <strong>  Rp 428.548</strong>
+                        </div>
+                    </li>
+                    </a>
+                    
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Wisata </h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Pada hari kerja</strong><br>
+                         Tiket masuk untuk wisatawan domestik adalah per orang <strong>Rp20.000 </strong><br>
+                              
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Hari Weakend</strong><br>
+                         Dan di akhir pekan atau libur nasional menjadi  per orang <strong>Rp30.000 </strong> 
+                              
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong> Wisatawan mancanegara</strong><br>
+                          harga tiket masuk adalah  per orang <strong>Rp200.000</strong> <br>
+                              
+                        </div>
+                    </li>
+                      <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Rombongan Pelajar/Mahasiswa</strong><br>
+                          Hari Kerja per orang (minimal 5 orang) <strong>Rp10.000</strong> <br>
+                           Akhir Pekan/Libur Nasional per orang (minimal 5 orang)<strong>Rp15.000</strong> 
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiu_VtDNUjtrdrHDGj_d_-aL7ptsgkeuI1qg&s">
+                        <div>
+                            <strong> Surfing </strong><br>
+                          Pulau Mentawai  terkenal sebagai salah satu spot surfing terbaik di dunia, dengan surf camp dan berbagai aktivitas seperti snorkeling dan berenang.<br>
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp0OxzAudnM8t6QLpKMEfGSIquR-th6A3PVQ&s">
+                        <div>
+                            <strong> Restoran dan Tempat Makan</strong><br>
+                          Terdapat beberapa tempat makan yang melayani wisatawan internasional, dan warung lokal serta makanan kaki lima yang tersedia di Tuapejat. <br>
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFhV6VJFdSD5VwJc0w8UOAbK0rD0oHqS95sw&s">
+                        <div>
+                            <strong>Transportasi</strong><br>
+                       Terdapat berbagai pilihan moda Transportasi yang bisa membawa anda menjelajah Pulau Mentawai.<br>
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgcyIAwSHLF0uXlkdsES_uGxXX5PTc_ltJRg&s">
+                        <div>
+                            <strong> Fasilitas Rekreasi Air</strong><br>
+                         Penyewaan perahu, arung jeram, dan kegiatan lainnya memungkinkan wisatawan untuk menikmati keindahan laut mentawai dari atas air. <br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Taman Nasional ujungkulon. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

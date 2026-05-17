@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulau Weh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+       a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html" class="logo">Menu</a>
+        <h1>Pulau Weh</h1>
+        <p>Pulau Weh atau dikenal juga dengan Pulau Sabang adalah pulau vulkanik kecil yang terletak di barat laut Pulau Sumatra.</p>
+    </header>
+
+    <section>
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127011.61918751146!2d95.21383895770686!3d5.839679284368954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3041cf2458af5be9%3A0x20892775b3c98e17!2sPulau%20We!5e0!3m2!1sid!2sid!4v1748922585659!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g2540440-d15348775-Reviews-AAL_Homestay-Sabang_Pulau_Weh_Aceh_Sumatra.html" target="_blank">              <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/2d/fb/c8/9b/aal-homestay.jpg?w=1000&h=-1&s=1">
+                        <div>
+                            <strong>AAL Homestay</strong><br>  
+                          Jl. Anoi Itam Mata Ie ~100 meter Dari Mata Ie Resort, Sabang, Pulau Weh 24411 Indonesia<br class="harga">
+                          <strong> Rp 225.478</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g2540440-d1636566-Reviews-Casa_Nemo_Beach_Resort_and_SPA-Sabang_Pulau_Weh_Aceh_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/1f/b1/17/casa-nemo.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>Casa Nemo Beach Resort and SPA</strong><br>
+                               Jl. K.H. Agus Salim, Sabang, Pulau Weh 23521 Indonesia<br>
+                                 <strong> Rp 1.161.818</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g2540440-d1870403-Reviews-Freddies_Santai_Sumurtiga-Sabang_Pulau_Weh_Aceh_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/a4/e0/98/the-view.jpg?w=300&h=300&s=1" alt="Villa Merapi">
+                        <div>
+                            <strong> Freddies Santai Sumurtiga</strong><br>
+                           Jalan Kyai Haji Agus Le Meulee Village, Sabang, Pulau Weh 23521 Indonesia<br>
+                            
+                      <strong>     Rp 257.756</strong>
+                        </div>
+                    </li>
+                    </a>    
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g2540440-d9781757-Reviews-Anoi_Itam_Resort-Sabang_Pulau_Weh_Aceh_Sumatra.html" target="_blank">
+                     <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/67/50/ec/nice-resort.jpg?w=300&h=300&s=1" alt="Villa Merapi">
+                        <div>
+                            <strong>Anoi Itam Resort</strong><br>
+                             Jl. Raya Desa Anoi Itam Kecamatan Sukaraja, Sabang, Pulau Weh Indonesia <br>
+                          <strong>Rp 368.223</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g1787388-d1947821-Reviews-Nagoya_Inn-Pulau_Weh_Aceh_Sumatra.html    " target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/2d/34/d6/photo4jpg.jpg?w=300&h=300&s=1" alt="Villa Merapi">
+                        <div>
+                            <strong>Nagoya Inn</strong><br>
+                           Jl. Cut Mutia No.34 Sabang, Pulau Weh Indonesia<br>
+                        
+                    <strong>  Rp 294.875</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Wisata</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong> Tidak ada tiket masuk Pulau Weh </strong><br>
+                             Pulau Weh sendiri tidak memungut biaya masuk, Anda cukup membayar tiket kapal feri untuk menyeberang. 
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://img.antarafoto.com/cache/1200x785/2022/10/31/kapal-feri-untuk-mendukung-sail-tidore-2022-12r35-dom.jpg">
+                        <div>
+                            <strong>Tiket Kapal Verry</strong><br>
+                            Harga tiket kapal feri dari Pelabuhan Ulee Lheue, Banda Aceh atau Pelabuhan Ulee Lheue, Sabang <br>
+                             sekitar <strong>Rp 20.000 per orang. </strong>
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-clipart/20220228/original/pngtree-24-hours-open-transparent-png-png-image_7322552.png">
+                        <div>
+                            <strong> Jam operasional kapal feri </strong><br>
+                            Jam operasional kapal feri biasanya mulai dari pagi hingga sore, contohnya ada yang berangkat <br>
+                             <strong>pukul 08.00 dan 14.30 WIB.</strong>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong> Area Parkir yang luas</strong><br>
+                           Tersedia area parkir yang cukup luas untuk menampung kendaraan pengunjung.<br>
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-i_V0YVPN97mLlRoJFLs7OPR8-7UjId7jCg&s">
+                        <div>
+                            <strong> Toko Oleh-oleh</strong><br>
+                          Tersedia toko yang menjual berbagai macam kerajinan khas Minangkabau dan oleh-oleh khas daerah.<br>
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwAFfzIl07x5A04uUKkfPFQ_SMiUp7lolhA&s">
+                        <div>
+                            <strong> Toilet</strong><br>
+                         Fasilitas toilet umum tersedia untuk memenuhi kebutuhan pengunjung.<br>
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiXPP-H4-8tz4lEqoVXxaE73XNJ5pWZo9TTg&s">
+                        <div>
+                            <strong> Wahana Permainan</strong><br>
+                         Ada wahana permainan seperti kuda tunggangan, mobil wisata (odong-odong), dan penyewaan baju adat untuk anak-anak.<br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Alam Pulau Weh. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

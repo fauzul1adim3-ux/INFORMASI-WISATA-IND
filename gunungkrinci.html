@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gunung Krinci</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+         a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html" class="logo">Menu</a>
+        <h1>Gunung Kerinci </h1>
+        <p>Gunung Kerinci adalah gunung tertinggi di pulau Sumatra dan gunung berapi tertinggi di Indonesia juga Asia Tenggara. </p>
+    </header>
+
+    <section>
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15952.276663704637!2d101.25386683143809!3d-1.6966451241579514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e2cf969cb1a6b07%3A0xc31a5eb85921983c!2sGn.%20Kerinci!5e0!3m2!1sid!2sid!4v1748921351767!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g15779211-d12403646-Reviews-Zahza_Hotel-Sungai_Sikai_Jambi_Province_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/2c/6a/fe/bf/caption.jpg">
+                        <div>
+                            <strong>Zahza Hotel</strong><br>  
+                           Jl. Raya Kayu Aro, Sungai Sikai 37163 Indonesia<br>
+                            8.2 km dari Gunung Kerinci.<br>
+                           Rp 242.498
+                        </div>
+                    </li>
+                    </a>
+
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g3213211-d20977973-Reviews-The_Hills_Kerinci-Kayu_Aro_Jambi_Province_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/partner/bookingcom/photo-s/2e/07/48/a8/the-hills-kerinci.jpg">
+                        <div>
+                            <strong>The Hills Kerinci</strong><br>
+                                Kawasan Destinasi Wisata Pesona Bukit Cinta, Kayu Aro 37163 Indonesia <br>
+                                 10.9 km dari Gunung Kerinci.<br>
+                             Rp 954.545
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g3213211-d3600192-Reviews-Homestay_Family-Kayu_Aro_Jambi_Province_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/1a/bf/f2/25/img-20200125-wa0016-largejpg.jpg" alt="Villa Merapi">
+                        <div>
+                            <strong> Homestay Family</strong><br>
+                          Lindung Jaya M-10 Kersik Tuo Kayu Aro - Kerinci - Jambi, Kayu Aro Indonesia<br>
+                          8.5 km dari Gunung Kerinci<br>
+                            Rp 385.341
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g3213211-d20098847-Reviews-Bintang_Kerinci_Hotel-Kayu_Aro_Jambi_Province_Sumatra.html" target="_blank">
+                     <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/2b/13/1f/2a/caption.jpg" alt="Villa Merapi">
+                        <div>
+                            <strong>Bintang Kerinci Hotel</strong><br>
+                             Jalan Raya Kerinci-Padang, Kayu Aro 37163 Indonesia <br>
+                             9.1 km dari Gunung Kerinci.<br>
+                            Rp 386.880
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g3213211-d14155353-Reviews-Pelangi_Guest_House-Kayu_Aro_Jambi_Province_Sumatra.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/14/45/66/44/beautiful-sunny-day-view.jpg?w=900&h=500&s=1" alt="Villa Merapi">
+                        <div>
+                            <strong>Pelangi Guest House</strong><br>
+                            Jl. Desa Giri Mulyo Rt 06, Giri Mulyo, Kayu Aro 37163 Indonesia<br>
+                         7.9 km dari Gunung Kerinci<br>
+                         Rp 827.556
+                        </div>
+                    </li>
+                    </a>
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Masuk</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong> Tiket Masuk </strong><br>
+                                wisatawan domestik dikenakan biaya per orang <strong>Rp 20.000</strong><br>
+                                 sedangkan wisatawan asing dikenakan biaya per orang <strong>Rp 150.000 </strong> 
+                             
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-clipart/20220228/original/pngtree-24-hours-open-transparent-png-png-image_7322552.png">
+                        <div>
+                            <strong> Jam Oprasional </strong><br>
+                             Pendakian Gunung Kerinci dibuka setiap hari dengan jam operasi pendakian antara pukul 06.00 hingga 17.00.  <br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://asset-2.tstatic.net/tribunjambitravel/foto/bank/images/bukit-casseavera.jpg">
+                        <div>
+                            <strong> area kemah</strong><br>
+                        Tersedia tempat untuk mendirikan tenda bagi pendaki.<br>
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTezi1Idis7l7Iu9VkHLActoaTW8KXWSIspig&s">
+                        <div>
+                            <strong> Mushola</strong><br>
+                          Tersedia tempat untuk beribadah bagi umat muslim. <br>
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwAFfzIl07x5A04uUKkfPFQ_SMiUp7lolhA&s">
+                        <div>
+                            <strong> Toilet</strong><br>
+                         Fasilitas toilet umum tersedia untuk memenuhi kebutuhan pengunjung.<br>
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxq2a3ssAagZ_dBxApFf1qWkKEBqGjEbN37g&s">
+                        <div>
+                            <strong> Warung Makan:</strong><br>
+                         Ada Tempat untuk mendapatkan makanan dan minuman Sebelum memulai pendakian.<br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Alam Gunung Kerinci. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

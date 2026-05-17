@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulau Seribu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+           
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        
+        }
+       
+       
+
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+      a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html"  class="logo">Menu</a>
+        <h1>Pulau Seribu</h1>
+        <p>Kabupaten Administrasi Kepulauan Seribu atau yang sering di sebut juga Kepulauan Seribu</p>
+    </header>
+
+    <section>   
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15883.106639041296!2d106.53970023207461!3d-5.599978454651231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6a7896d3eebd85%3A0xd2e059097387363b!2sKepulauan%20Seribu!5e0!3m2!1sid!2sid!4v1749002711840!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g12706640-d12491011-Reviews-Seribu_Resort-Pramuka_Island_Thousand_Islands_Java.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/18/c9/76/caption.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>Seribu Resort</strong><br>  
+                        Main Street, 14530 Indonesia<br>
+                    <strong>Rp 723.779</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.traveloka.com/id-id/hotel/indonesia/pari-solata-seaview-homestay-3000010023155" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/2e/03/47/a8/nearby-landmark.jpg?w=600&h=-1&s=1">
+                        <div>
+                            <strong> Pari Solata Seaview</strong><br>
+                          Jl. Jalan Dermaga Pulau Pari no.2, Pulau Pari, Kec. Kepulauan Seribu Selatan Indonesia<br>
+                      <strong>Rp 117.100</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.traveloka.com/en-id/hotel/indonesia/amaris-hotel-juanda-339141?clickref=1011lBjI8YCG&utm_id=6wVpZzyA&campaign_id=1100l6465&partner_id=1101l345763&gad_source=1" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/de/51/1e/hotel-88-kopo-bandung.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>Amaris Hotel Juanda</strong><br>
+                        Jl. Ir. H Juanda Raya no. 3, Jakarta 10120 Indonesia<br>
+                        <strong>Rp 490.260</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.traveloka.com/id-id/hotel/indonesia/bobobox-juanda-jakarta-9000000881702?clickref=1110l5rIxcv&utm_id=6wVpZzyA&campaign_id=1100l6465&partner_id=1101l345763&gad_source=1" target="a">
+                     <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/2e/09/ae/4f/bobopod-juanda-jakart.jpg?w=900&h=-1&s=1">
+                        <div>
+                            <strong>Bobobox Pods Juanda Jakarta</strong><br>
+                         Ruko Raffles Square Blok A No. 5, Jalan Ir. H. Juanda No. 1, Gambir, RT.8/RW.1, Pasar Baru, Sawah Besar, Jakarta<br>
+                        <strong>Rp 244.272</strong>
+                        </div>
+                    </li>
+                    </a>
+                    
+                    <a href="https://all.accor.com/hotel/C0Q3/index.id.shtml" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/de/34/8f/exterior.jpg?w=900&h=500&s=1">
+                        <div>
+                            <strong>Mövenpick Hotel Jakarta City Centre</strong><br>
+                       Jalan Pecenongan No 7-17, Jakarta 10120 Indonesia<br>
+                          <strong>Rp 1.512.513</strong>
+                        </div>
+                    </li>
+                    </a>
+                
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Wisata </h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://visitpulauseribu.com/wp-content/uploads/2022/09/kapal-kayu.jpg">
+                        <div>
+                            <strong>Kapal Ferry Tradisional</strong><br>
+                            Dari Dermaga Kaliadem ke- <br>
+                         P.Pramuka per orang <strong>Rp 85.000. </strong><br>
+                          P.Kelapa <strong>Rp 95.000 per orang. </strong>
+                              
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://travelseru.com/wp-content/uploads/2017/10/Sewa-Kapal-Speedboat-Kepulauan-Seribu-Travelserucom.jpg">
+                        <div>
+                            <strong>Speedboat (dari Marina Ancol)</strong><br>
+                        Pulau Pari (sekali jalan) <strong>Rp 215.000/orang</strong>  
+                         
+                              
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20230227/ourmid/pngtree-golden-ticket-png-image_6621563.png">
+                        <div>
+                            <strong>Tiket Masuk (Rombongan Pelajar/Mahasiswa Minimal 10 orang) </strong><br>
+                          Mancanegara <strong>Rp 100.000</strong> <br>
+                          Domestik <strong>Rp 3.000</strong>
+                              
+                        </div>
+                    </li>
+                      <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong>Parkir kendaraan pribadi </strong><br>
+                          Parkir motor <strong>Rp 5.000</strong><br>
+                           Parkir mobil <strong>Rp 10.000</strong>.     
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://awsimages.detik.net.id/community/media/visual/2024/09/04/transportasi-kepulauan-seribu_169.jpeg?w=600&q=90">
+                        <div>
+                            <strong>Dermaga</strong><br>
+                          Untuk transportasi antar pulau.
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpc0jMsKbuEB1B85Ng03r1ih_uArO3RraqUg&s">
+                        <div>
+                            <strong>ATM dan Mini Market</strong><br>
+                         Untuk kebutuhan finansial dan sehari-hari.
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcMRFU0_5K8tOXt2BLMnxN1LSSdDOkaRnTTA&s">
+                        <div>
+                            <strong>Klinik</strong><br>
+                       Fasilitas kesehatan untuk kebutuhan medis.
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC7SkeZg-Ns0CVLeEAoHykMPNYYtWV4x814A&s">
+                        <div>
+                            <strong>Restoran dengan Dua Lantai</strong><br>
+                         Beberapa restoran menawarkan pengalaman makan yang lebih privat dan mewah di lantai atas. 
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Alam Pulau Seribu. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>

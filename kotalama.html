@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kota Lama</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Animasi */
+        .fadeIn {
+            animation: fadeIn 2.5s ease-in-out;
+       
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 5; }
+          
+        }
+
+        /* Header */
+        header {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color: rgb(10, 10, 10);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Peta */
+        #map {
+            height: 450px;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Konten */
+        section {
+            margin: 20px;
+        }
+
+        .content-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 5px 0;
+        }
+
+        /* Gambar hotel */
+        .hotel-info {
+            display: flex;
+            align-items: center;  
+           
+        }
+
+        .hotel-info img {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            margin-right: 15px;
+            border-radius: 8px;
+        
+        }
+       
+       
+
+
+        footer {
+            background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20210709/pngtree-abstract-backgrouns-set-grunge-texture-minimalistic-art-brush-strokes-style-design-image_739359.jpg');
+            color:  rgb(8, 8, 8);
+            text-align: center;
+            justify-content: space-between;
+             align-items: center;
+             padding: 2rem 9%;
+             font-weight: bold;
+
+        }
+        .harga{
+            font-weight: bold;
+        }
+        .rekomend{
+          text-align: center  ;
+        }
+        .logo {
+        font-size: 2.5rem;
+        color: #242424;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 700;
+        cursor: default;
+         justify-content: space-between;
+         text-decoration: none;
+         position: absolute;
+        top: 50px;
+        left: 50px;
+      }
+      a:link, a:visited {
+  color: black; /* Atur warna teks yang diinginkan */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+        /* Responsif untuk tampilan mobile */
+        @media screen and (max-width: 768px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="fadeIn">
+      <a href="barudak.html"  class="logo">Menu</a>
+        <h1>Kota Lama</h1>
+        <p>"Kota Lama" dapat merujuk pada beberapa lokasi di Indonesia, salah satunya adalah Kota Lama Semarang.</p>
+    </header>
+
+    <section>   
+        <div class="content-container">
+            <!-- Peta Lokasi -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Lokasi Wisata</h2>
+                <div id="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31682.61550100595!2d110.39987264458705!3d-6.970701955069145!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e70f35649aa5e89%3A0x36af9cb064c11968!2sKota%20Lama%20Semarang!5e0!3m2!1sid!2sid!4v1749106864153!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+
+            <!-- Hotel Terdekat -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Rekomendasi Hotel Terdekat </h2>
+                <ul>
+                     <a href="https://www.tripadvisor.co.id/Hotel_Review-g297712-d5007493-Reviews-Holiday_Inn_Express_Semarang_Simpang_Lima_an_IHG_hotel-Semarang_Central_Java_Java.html" target="_blank">
+                    <li class="hotel-info" >
+                        <img  src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/01/a2/d0/holiday-inn-express-semarang.jpg?w=900&h=500&s=1">
+                        <div>
+                           <strong>Holiday Inn Express Semarang Simpang Lima, an IHG hotel</strong><br>  
+                       Jl. Ahmad Yani no. 145 Jl. Ahmad Yani, Semarang 50241 Indonesia<br>
+                        2.6 km dari Kota Lama Semarang <br>
+                    <strong>Rp 522.000</strong>
+                        </div>
+                    </li>
+                    </a>
+                   
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297712-d2182285-Reviews-Surya_Boutique_Hotel-Semarang_Central_Java_Java.html" target="_blank">
+                    <li class="hotel-info" >
+                        <img  src="https://media-cdn.tripadvisor.com/media/photo-s/0a/52/34/27/photoshot-from-street.jpg">
+                        <div>
+                           <strong>Gopalan Borobudur</strong><br>  
+                    Jl. Imam Bonjol No.28 Pandansari, Semarang 50139 Indonesia<br>
+                      0.9 km dari Kota Lama Semarang<br>
+                    <strong>Rp 165.294</strong> 
+                        </div>
+                    </li>
+                    </a>
+
+                     <a href="https://www.tripadvisor.co.id/Hotel_Review-g297712-d24834443-Reviews-Kotta_Hotel_Semarang-Semarang_Central_Java_Java.html" target="_blank">
+                    <li class="hotel-info" >
+                        <img  src="https://media-cdn.tripadvisor.com/media/photo-s/27/10/83/80/kotta-hotel-semarang.jpg">
+                        <div>
+                           <strong> Kotta Hotel Semarang</strong><br>  
+                       Jl. Taman Srigunting No. 14, Semarang 50174 Indonesia<br>
+                     0.0 km dari Kota Lama Semarang<br>
+                    <strong>Rp 627.461 </strong> 
+                        </div>
+                    </li>
+                    </a>
+
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297712-d11980055-Reviews-Hotel_Chanti-Semarang_Central_Java_Java.html" target="_blank">
+                     <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/0f/4b/22/7e/building.jpg">
+                        <div>
+                            <strong>Hotel Chanti</strong><br>
+                         Jl. Borobudur Ngadiharjo Dusun Bumisegoro, Borobudur, Magelang 56553 Indonesia<br>
+                      1.2 km dari Kota Lama Semarang<br>
+                        <strong>Rp 581.464</strong>
+                        </div>
+                    </li>
+                    </a>
+
+                    <a href="https://www.tripadvisor.co.id/Hotel_Review-g297712-d2182285-Reviews-Surya_Boutique_Hotel-Semarang_Central_Java_Java.html" target="_blank">
+                    <li class="hotel-info">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/0a/52/34/27/photoshot-from-street.jpg">
+                        <div>
+                            <strong> Surya Boutique Hotel Kota Lama Semarang</strong><br>
+                      Jl. Imam Bonjol No.28 Pandansari, Semarang 50139 Indonesia<br>
+                    0.9 km dari Kota Lama Semarang<br>
+                          <strong>Rp 165.664</strong>
+                        </div>
+                    </li>
+                    </a>
+                </ul>
+            </div>
+
+            <!-- Info Tiket Masuk -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Informasi Tiket Wisata </h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS6JLRXYcJVm-cLawHxW6BLLslmcNuVTSe6A&s">
+                        <div>
+                            <strong>Museum Kota Lama</strong><br>
+                        Tiket masuk Per orang<strong> Rp 10.000 </strong> <br>
+                     
+                              
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf7ND3u0alsczOMasF_ulPwtcAIWru-BaY-w&s">
+                        <div>
+                            <strong>Museum 3D Trick Art</strong><br>
+                             Tiket masuk Per orang  <strong>Rp 40.000 </strong>  
+                         
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJpGsyGruJoHryWS_NftrK4-UY-I9DSgMh8w&s">
+                        <div>
+                            <strong>Gereja Blenduk</strong><br>
+                       Tiket masuk gratis, namun pengunjung perlu membeli tiket di Museum 3D Trick Art jika ingin mengunjungi kedua tempat sekaligus. 
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXunuGcqU7GsJC_s7UbePPAePXNABIcz85Uw&s">
+                        <div>
+                            <strong>Taman Srigunting</strong><br>
+                                     Tiket masuk gratis.   
+                        </div>
+                    </li>
+                      
+                </ul>
+            </div>
+
+            <!-- Fasilitas -->
+            <div class="card fadeIn">
+                <h2 class="rekomend">Fasilitas Tersedia</h2>
+                <ul>
+                   <li class="hotel-info">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwAFfzIl07x5A04uUKkfPFQ_SMiUp7lolhA&s">
+                        <div>
+                            <strong>Toilet</strong><br>
+                         Tersedia toilet umum di area Candi Borobudur. 
+                        </div>
+                    </li>
+                     <li class="hotel-info">
+                        <img src="https://moderanesia.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-16-at-06.25.32-800x445.jpeg">
+                        <div>
+                            <strong>Mushola</strong><br>
+                        Tersedia mushola untuk beribadah bagi pengunjung yang beragama Islam. 
+                        </div>
+                    </li>
+                   <li class="hotel-info">
+                        <img src="https://media.suara.com/pictures/653x366/2019/02/01/54923-kota-lama-1.jpg">
+                        <div>
+                            <strong>Penyewaan vespa</strong><br>
+                  Vespa yang disewakan pun dilengkapi dengan boncengan samping. Tetapi, bisa juga hanya berfoto di atas vespa dengan memberikan dana sukarela dan tidak digunakan berkeliling.
+                        </div>
+                    </li>
+                    <li class="hotel-info">
+                        <img src="https://png.pngtree.com/png-vector/20220520/ourlarge/pngtree-vector-parking-logo-and-sign-icon-for-parking-area-vector-png-image_45481946.jpg">
+                        <div>
+                            <strong>Area Parkir</strong><br>
+                     Tersedia area parkir yang luas untuk mobil dan bus. 
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Wisata Kota Lama. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>
